@@ -1,0 +1,10 @@
+{
+  "name": "serhii",
+  "version": "1.0.0",
+  "description": "homework project",
+  "scripts": {
+     "start": "node main.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
